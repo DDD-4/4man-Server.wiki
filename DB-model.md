@@ -10,12 +10,14 @@
 
 
 ```SQL
-CREATE TABLE member (
-  id varchar(50) PRIMARY KEY,
-  main_area varchar(20),
-  self_intro varchar(1000),
-  age int,
-  job varchar(20)
+create table member
+(
+	id varchar(50) not null
+		primary key,
+	main_area varchar(20) null,
+	self_intro varchar(1000) null,
+	age int null,
+	gender varchar(20) null
 );
 ```
 
