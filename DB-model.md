@@ -1,7 +1,7 @@
 미정된부분은 italic
 
 ### Member
-- 아이디(식별용) id _varchar(50)_ PRIMARY KEY
+- 아이디(식별용) id_string _varchar(50)_ PRIMARY KEY
 - 닉네임 nickname varchar(50)
 - 선호 메뉴 menu_preference varchar(20)
 - 자기 소개 self_intro varchar(1000)
@@ -12,7 +12,7 @@
 ```SQL
 create table member
 (
-	id varchar(50) not null
+	id_string varchar(50) not null
 		primary key,
 	nickname varchar(50) not null,
 	self_intro varchar(1000) null,
