@@ -7,7 +7,7 @@
 - 자기 소개 self_intro varchar(1000)
 - 나이 age int
 - 성별 gender varchar(20)
-
+- 버전 version int
 
 ```SQL
 create table member
@@ -18,6 +18,7 @@ create table member
 	self_intro varchar(1000) null,
 	age int null,
 	gender varchar(20) null
+	version int not null,
 );
 ```
 
