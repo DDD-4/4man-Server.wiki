@@ -32,7 +32,7 @@ create table member
 
 ```SQL
 CREATE TABLE meeting (
-  id int AUTO_INCREMENT PRIMARY KEY,
+  id SERIAL PRIMARY KEY,
   coordinates varchar(100),
   due varchar(100),
   price_range varchar(100),
