@@ -19,6 +19,9 @@ create table member
 	age int null,
 	gender varchar(20) null
 );
+
+ALTER TABLE public.member
+    ADD CONSTRAINT id_unique UNIQUE (id);
 ```
 
 ### Meeting
