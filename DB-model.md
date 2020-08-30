@@ -12,7 +12,7 @@
 ```SQL
 create table member
 (
-	no int not null primary key,
+	no serial primary key,
 	id varchar(50) not null,
 	nickname varchar(50) not null,
 	self_intro varchar(1000) null,
